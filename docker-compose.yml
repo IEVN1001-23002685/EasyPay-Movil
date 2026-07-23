@@ -1,0 +1,14 @@
+services:
+  react-native:
+    build: .
+    container_name: react-native
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "8081:8081"
+      - "19000:19000"
+      - "19001:19001"
+      - "19002:19002"
+    stdin_open: true
+    tty: true
